@@ -1,0 +1,48 @@
+👤 Anggota 1: Data Preparation & Overview (Beban: Sedang)
+Karena Cell 1 dan 2 kodenya sangat pendek, Anggota 1 harus mempresentasikan asal mula datanya juga.
+
+Presentasi (Di luar Colab): Menjelaskan Latar Belakang dan bagaimana pengumpulan datanya (menyebutkan file merge_dataset.py).
+Presentasi (Di Colab):
+Cell 1: Menjelaskan Library utama yang dipakai (Pandas, Sastrawi, Sklearn).
+Cell 2: Membaca Dataset & mengecek bentuk data awal yang kotor.
+
+
+👤 Anggota 2: NLP Preprocessing (Beban: Tinggi)
+Hanya memegang 1 cell, tetapi ini adalah cell dengan logika paling panjang dan krusial.
+
+Presentasi (Di Colab):
+Cell 3: Murni menjelaskan satu cell ini secara mendalam. Menjelaskan mengapa butuh RegEx (untuk menghapus mention/hashtag), alasan membuang kata di bawah 3 kata, dan yang paling penting: membahas daftar Custom Stopwords (mengapa nama daerah atau nama akun SPPG dibuang agar algoritma tidak salah fokus).
+
+
+👤 Anggota 3: TF-IDF & Ekstraksi Keyword (Beban: Sedang - Tinggi)
+Awalnya Anggota 3 hanya kebagian TF-IDF yang kodenya pendek. Untuk menyeimbangkannya, Anggota 3 juga mempresentasikan Top Keywords. Secara keilmuan, Top Keywords didapat dari bobot TF-IDF, jadi ini sangat nyambung!
+
+Presentasi (Di Colab):
+Cell 4: Menjelaskan parameter TF-IDF (mengapa pakai Bigram dan apa fungsi min_df=5).
+Cell 8: Menjelaskan bagaimana model mengekstrak 10 kata kunci teratas (Top Keywords) dari matriks TF-IDF untuk masing-masing centroid.
+
+
+👤 Anggota 4: Algoritma K-Means & Penentuan K (Beban: Tinggi)
+Fokus murni pada mesin algoritmanya (Model). Kodenya cukup panjang karena melibatkan grafik.
+
+Presentasi (Di Colab):
+Cell 5: Menjelaskan pencarian jumlah kelompok optimal (Elbow Method) dan cara membaca grafiknya.
+Cell 6: Menjalankan algoritma K-Means, membagi dokumen, dan menampilkan Bar Chart (Grafik Batang) distribusi jumlah dokumen per klaster.
+
+
+👤 Anggota 5: Evaluasi & Knowledge Discovery (Beban: Sedang - Tinggi)
+Tugasnya adalah "Tukang Cerita" (menutup presentasi). Kodenya memang banyak cell, tapi isinya dominan menampilkan gambar/grafik (Visualisasi), bukan logika rumit.
+
+Presentasi (Di Colab):
+Cell 7: Menjelaskan Silhouette Score (kenapa nilainya kecil tapi tetap valid).
+Cell 9 & 10: Menunjukkan hasil penamaan cluster dan letaknya di grafik titik (PCA 2D).
+Cell 11 & 12: Menunjukkan gambar Word Cloud dari kata-kata dominan lalu membacakan kesimpulan akhirnya.
+
+
+
+Kenapa ini jauh lebih adil?
+Anggota 1 tertolong dengan menjelaskan alur data mentah di awal presentasi.
+Anggota 2 fokus ke satu tugas berat (Pembersihan Teks) tanpa direcoki hal lain.
+Anggota 3 mendapat tanggung jawab tambahan yang secara teknis (TF-IDF) sangat berhubungan.
+Anggota 4 fokus ke Matematika/Algoritma modelnya (Elbow & K-Means).
+Anggota 5 fokus ke Visualisasi & Evaluasi (Banyak gambar).
